@@ -1,0 +1,12 @@
+{
+  "name": "simmer",
+  "version": "0.3.0",
+  "description": "A live dashboard for Claude Code workflows. Shows every agent with a portrait, its phase, tool calls and output, and opens on its own when a workflow starts.",
+  "author": {
+    "name": "Mark Smyth",
+    "url": "https://github.com/msni84"
+  },
+  "homepage": "https://github.com/msni84/simmer",
+  "repository": "https://github.com/msni84/simmer",
+  "keywords": ["dashboard", "workflows", "agents", "swarm"]
+}

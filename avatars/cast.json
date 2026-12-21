@@ -1,0 +1,493 @@
+{
+  "_about": "Simmer's cast. An agent's category comes from its label (the part before ':' first, then every word), then from its brief. Its portrait and name come from that category's faces, each used once per run. A category that runs out borrows unused faces from its 'spill' sibling, and only then repeats. Portraits are <category>/<face>.webp, 256 px, transparent.",
+  "fallback": "helper",
+  "categories": {
+    "research": {
+      "title": "researcher",
+      "spill": "explore",
+      "keywords": [
+        "research",
+        "investigat",
+        "study",
+        "analys",
+        "analyz",
+        "audit",
+        "survey",
+        "scan",
+        "read",
+        "ux",
+        "user",
+        "interview",
+        "compar",
+        "benchmark",
+        "learn"
+      ],
+      "faces": [
+        {
+          "face": "barnaby",
+          "name": "Barnaby",
+          "role": "Reader",
+          "bio": "Reads the docs and sources in full and pulls out what matters."
+        },
+        {
+          "face": "inspector-nib",
+          "name": "Inspector Nib",
+          "role": "Live checker",
+          "bio": "Checks the live product to see how it really works."
+        },
+        {
+          "face": "archie",
+          "name": "Archie",
+          "role": "Archivist",
+          "bio": "Finds earlier docs and decisions on the topic."
+        },
+        {
+          "face": "wren",
+          "name": "Wren",
+          "role": "User researcher",
+          "bio": "Studies how people use the product."
+        }
+      ]
+    },
+    "explore": {
+      "title": "explorer",
+      "spill": "research",
+      "keywords": [
+        "explor",
+        "scout",
+        "search",
+        "find",
+        "discover",
+        "map",
+        "crawl",
+        "fetch",
+        "data",
+        "mine",
+        "miner",
+        "query",
+        "sql",
+        "gather",
+        "collect",
+        "harvest",
+        "sweep",
+        "locate",
+        "grep"
+      ],
+      "faces": [
+        {
+          "face": "dex",
+          "name": "Dex",
+          "role": "Data digger",
+          "bio": "Pulls the numbers out of the data."
+        },
+        {
+          "face": "penny",
+          "name": "Penny",
+          "role": "Scout",
+          "bio": "Looks around a new area and reports what it finds."
+        }
+      ]
+    },
+    "plan": {
+      "title": "planner",
+      "spill": "design",
+      "keywords": [
+        "plan",
+        "concept",
+        "idea",
+        "ideate",
+        "brainstorm",
+        "strateg",
+        "architect",
+        "outline",
+        "scope",
+        "roadmap",
+        "spec",
+        "propos",
+        "approach"
+      ],
+      "faces": [
+        {
+          "face": "glim",
+          "name": "Glim",
+          "role": "Idea maker",
+          "bio": "Comes up with ideas and options."
+        },
+        {
+          "face": "nova",
+          "name": "Nova",
+          "role": "Goal keeper",
+          "bio": "Keeps the work pointed at the goal."
+        },
+        {
+          "face": "captain-gambit",
+          "name": "Captain Gambit",
+          "role": "Strategist",
+          "bio": "Compares the options and picks one."
+        },
+        {
+          "face": "cog",
+          "name": "Cog",
+          "role": "Planner",
+          "bio": "Plans how the system should work before it is built."
+        }
+      ]
+    },
+    "design": {
+      "title": "designer",
+      "spill": "plan",
+      "keywords": [
+        "design",
+        "mockup",
+        "ui",
+        "layout",
+        "visual",
+        "style",
+        "theme",
+        "figma",
+        "wirefram",
+        "prototyp",
+        "deck",
+        "slide",
+        "brand"
+      ],
+      "faces": [
+        {
+          "face": "pixel",
+          "name": "Pixel",
+          "role": "Screen designer",
+          "bio": "Designs the screens."
+        },
+        {
+          "face": "slidey",
+          "name": "Slidey",
+          "role": "Layout designer",
+          "bio": "Lays out screens and slides so they are easy to read."
+        },
+        {
+          "face": "velvet",
+          "name": "Velvet",
+          "role": "Visual designer",
+          "bio": "Polishes how each screen looks."
+        }
+      ]
+    },
+    "build": {
+      "title": "builder",
+      "spill": "fix",
+      "keywords": [
+        "build",
+        "code",
+        "coder",
+        "coding",
+        "implement",
+        "impl",
+        "dev",
+        "develop",
+        "create",
+        "make",
+        "scaffold",
+        "generat",
+        "migrat",
+        "port",
+        "page",
+        "hub",
+        "feature",
+        "engineer"
+      ],
+      "faces": [
+        {
+          "face": "bricks",
+          "name": "Bricks",
+          "role": "Builder",
+          "bio": "Builds the work step by step and checks it as it goes."
+        },
+        {
+          "face": "nest",
+          "name": "Nest",
+          "role": "Foundation builder",
+          "bio": "Sets up the base the rest of the work sits on."
+        },
+        {
+          "face": "mortar",
+          "name": "Mortar",
+          "role": "Assembler",
+          "bio": "Puts the parts together into one working piece."
+        },
+        {
+          "face": "kit",
+          "name": "Kit",
+          "role": "Coder",
+          "bio": "Writes the code change."
+        }
+      ]
+    },
+    "fix": {
+      "title": "fixer",
+      "spill": "build",
+      "keywords": [
+        "fix",
+        "repair",
+        "patch",
+        "debug",
+        "bug",
+        "refactor",
+        "cleanup",
+        "mend",
+        "resolv",
+        "apply",
+        "address",
+        "tidy"
+      ],
+      "faces": [
+        {
+          "face": "spanner",
+          "name": "Spanner",
+          "role": "Fixer",
+          "bio": "Fixes problems and tidies up afterwards."
+        },
+        {
+          "face": "stitch",
+          "name": "Stitch",
+          "role": "Mender",
+          "bio": "Fills gaps and smooths rough edges."
+        },
+        {
+          "face": "tinker",
+          "name": "Tinker",
+          "role": "Debugger",
+          "bio": "Finds the cause of a bug and fixes it."
+        },
+        {
+          "face": "sprocket",
+          "name": "Sprocket",
+          "role": "Quick fixer",
+          "bio": "Makes small fixes fast."
+        },
+        {
+          "face": "rivet",
+          "name": "Rivet",
+          "role": "Repeat fixer",
+          "bio": "Fixes problems it has seen before."
+        }
+      ]
+    },
+    "review": {
+      "title": "reviewer",
+      "spill": "verify",
+      "keywords": [
+        "review",
+        "critic",
+        "critiq",
+        "judge",
+        "stress",
+        "assess",
+        "evaluat",
+        "eval",
+        "grade",
+        "score",
+        "exec",
+        "feedback",
+        "opinion"
+      ],
+      "faces": [
+        {
+          "face": "grumbles",
+          "name": "Grumbles",
+          "role": "Tough reviewer",
+          "bio": "Looks for every weak spot in the work."
+        },
+        {
+          "face": "lens",
+          "name": "Lens",
+          "role": "Final reviewer",
+          "bio": "Gives the work one last full read before it is done."
+        },
+        {
+          "face": "quibble",
+          "name": "Quibble",
+          "role": "Line reviewer",
+          "bio": "Checks the work line by line."
+        },
+        {
+          "face": "boardley",
+          "name": "Boardley",
+          "role": "Exec reviewer",
+          "bio": "Reads it like a busy exec would and asks the hard questions."
+        }
+      ]
+    },
+    "verify": {
+      "title": "verifier",
+      "spill": "review",
+      "keywords": [
+        "verif",
+        "check",
+        "test",
+        "qa",
+        "validat",
+        "factcheck",
+        "lint",
+        "confirm",
+        "proof",
+        "consisten",
+        "regress",
+        "assert",
+        "type"
+      ],
+      "faces": [
+        {
+          "face": "tally",
+          "name": "Tally",
+          "role": "Fact checker",
+          "bio": "Checks each claim against its source."
+        },
+        {
+          "face": "prudence",
+          "name": "Prudence",
+          "role": "Checklist checker",
+          "bio": "Makes sure every requirement is met."
+        },
+        {
+          "face": "echo",
+          "name": "Echo",
+          "role": "Consistency checker",
+          "bio": "Spots things that should match but do not."
+        }
+      ]
+    },
+    "reconcile": {
+      "title": "reconciler",
+      "spill": "write",
+      "keywords": [
+        "reconcil",
+        "merge",
+        "synth",
+        "summar",
+        "dedup",
+        "consolidat",
+        "combin",
+        "aggregat",
+        "collat",
+        "storyline",
+        "facts",
+        "unify",
+        "join"
+      ],
+      "faces": [
+        {
+          "face": "ledger",
+          "name": "Ledger",
+          "role": "Number checker",
+          "bio": "Makes sure all the numbers agree."
+        },
+        {
+          "face": "poise",
+          "name": "Poise",
+          "role": "Balancer",
+          "bio": "Weighs up conflicting views and settles them."
+        },
+        {
+          "face": "plotsy",
+          "name": "Plotsy",
+          "role": "Story editor",
+          "bio": "Makes the whole piece read as one clear story."
+        },
+        {
+          "face": "jigsaw",
+          "name": "Jigsaw",
+          "role": "Merger",
+          "bio": "Brings separate pieces of work together."
+        }
+      ]
+    },
+    "write": {
+      "title": "writer",
+      "spill": "reconcile",
+      "keywords": [
+        "writ",
+        "draft",
+        "doc",
+        "copy",
+        "report",
+        "post",
+        "note",
+        "readme",
+        "changelog",
+        "blog",
+        "translat",
+        "explain",
+        "brief"
+      ],
+      "faces": [
+        {
+          "face": "quill",
+          "name": "Quill",
+          "role": "Writer",
+          "bio": "Turns the work into a short, clear write-up."
+        },
+        {
+          "face": "margo",
+          "name": "Margo",
+          "role": "Drafter",
+          "bio": "Writes a quick first draft, then improves it."
+        },
+        {
+          "face": "folio",
+          "name": "Folio",
+          "role": "Docs writer",
+          "bio": "Writes and updates the documentation."
+        }
+      ]
+    },
+    "media": {
+      "title": "media maker",
+      "spill": "design",
+      "keywords": [
+        "video",
+        "record",
+        "film",
+        "captur",
+        "screenshot",
+        "editor",
+        "promo",
+        "reel",
+        "audio",
+        "image",
+        "render",
+        "gif",
+        "anim"
+      ],
+      "faces": [
+        {
+          "face": "splice",
+          "name": "Splice",
+          "role": "Video editor",
+          "bio": "Edits, captions and times video."
+        }
+      ]
+    },
+    "helper": {
+      "title": "helper",
+      "spill": "write",
+      "keywords": [
+        "help",
+        "assist",
+        "support",
+        "general",
+        "misc",
+        "task",
+        "worker",
+        "agent"
+      ],
+      "faces": [
+        {
+          "face": "sunny",
+          "name": "Sunny",
+          "role": "Helper",
+          "bio": "Does whatever general task it is given."
+        }
+      ]
+    }
+  }
+}

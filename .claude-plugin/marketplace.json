@@ -1,0 +1,15 @@
+{
+  "name": "simmer",
+  "description": "Simmer, a live dashboard for Claude Code workflows.",
+  "owner": {
+    "name": "Mark Smyth",
+    "url": "https://github.com/msni84"
+  },
+  "plugins": [
+    {
+      "name": "simmer",
+      "source": "./",
+      "description": "A live dashboard for Claude Code workflows."
+    }
+  ]
+}

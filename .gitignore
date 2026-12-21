@@ -1,0 +1,13 @@
+# Installed packages. The built page in app/dist is committed, so the plugin works without a build step.
+node_modules/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+
+# Demo runs and logs
+.demo-data/
+*.log
+
+.DS_Store
+.env
+.env.*
